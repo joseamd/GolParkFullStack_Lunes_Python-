@@ -6,10 +6,19 @@ function TarjetaTurno({ turno, onReservar }) {
 
       <h3 className="text-lg font-extrabold text-green-900">
         {turno.cancha}
-      </h3>
+      </h3>      
       
-      <p>Hora: {turno.hora}</p>
-      <p>Precio: {formatearPrecio(turno.precio)}</p>
+      <div className="mt-3 space-y-3 text-sm text-slate-600">
+        <p className="flex items-center gap-3">
+          <span className="text-lg">🕒</span>
+          <span>Hora: {turno.hora}</span>
+        </p>
+
+        <p className="flex items-center gap-3">
+          <span className="text-lg">💰</span>
+          <span>Precio: {formatearPrecio(turno.precio)}</span>
+        </p>
+      </div>
 
       <button
         type="button"
